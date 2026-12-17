@@ -1,13 +1,13 @@
 {
-    "version": "2026.3.1-263.8311.197",
+    "version": "2026.3.2-263.9005.88",
     "description": "Cross-Platform IDE for Databases & SQL by JetBrains.",
     "homepage": "https://www.jetbrains.com/datagrip/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.jetbrains.com/store/license.html"
     },
-    "url": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.exe#/dl.7z",
-    "hash": "d65d88b41944523808177080d4467a5d380288c4b0876387e8d0c2e362522f23",
+    "url": "https://download.jetbrains.com/datagrip/datagrip-2026.3.2.exe#/dl.7z",
+    "hash": "1ac115d8c908dff1e35c1bd92dd0c8cf102f05cc427516321706db4e132228ab",
     "extract_to": "IDE",
     "installer": {
         "script": [
