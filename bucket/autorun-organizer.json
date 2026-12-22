@@ -9,7 +9,7 @@
         "url": "https://www.chemtable.com/autorun-organizer.htm"
     },
     "description": "Autorun Organizer. Free Startup Manager for Windows",
-    "hash": "0e1c3696efd97aaa80cc3bb28f404afc2f48aed4182a40a94bbd0c22cddbc1af",
+    "hash": "e22ccef33f3cc7052c57e026cd3bdc5890a57a007640d30373cb20a93930ba33",
     "homepage": "https://www.chemtable.com/autorun-organizer.htm",
     "innosetup": true,
     "license": "Freeware",
@@ -32,5 +32,5 @@
         ]
     ],
     "url": "https://files.chemtable.com/ao/autorun-organizer-setup.exe",
-    "version": "8.0"
+    "version": "8.01"
 }
